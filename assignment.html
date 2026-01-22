@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<body>
+    <form action="" method="post">
+        <h1>Contact Us</h1>
+        <div>
+            <label for="First name">First Name*</label>
+        </div>
+        <div>
+            <input type="text" id="first_name" name="first_name" required placeholder="Put First Name">
+        </div>
+        <div>
+            <label for="Second name">Last Name:</label>
+        </div>
+        <div>
+            <input type="text" id="third_name" name="third_name" required placeholder="Put Third Name">
+        </div>
+        <div>
+            <label for="Last name">Last Name:</label>
+        </div>
+        <div>
+            <input type="text" id="last_name" name="last_name" required placeholder="Put Last Name">
+        </div>
+        <div>
+            <label for="email">Email:</label>
+        </div>
+        <div>
+            <input type="email" id="email" name="Email Address" required placeholder="Put Email">
+        </div>
+            
+       <div class="query-box">
+  <label class="main-label">Query Type:</label>
+
+<div class="query-container">
+  <div class="query-card">
+    <input type="radio" id="general_enquiries" name="query_type" value="General Enquiries">
+    <label for="general_enquiries">General Enquiries</label>
+  </div>
+
+  <div class="query-card">
+    <input type="radio" id="support_request" name="query_type" value="Support Request">
+    <label for="support_request">Support Request</label>
+  </div>
+</div>
+        <div>
+            <label for="message">Message:</label>
+        </div>
+        <div>
+            <!-- Using a textarea for the message -->
+            <textarea id="message" name="message" rows="4"></textarea>
+        </div>
+        <div>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I consent to being contacted by the team</label>
+        </div>
+        <div>
+            <input type="submit" value="Submit">
+        </div>
+    </form>
+
+</body>
+<style>
+    
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background-color: #333;
+    }
+    form {
+        max-width: 600px;
+        margin: auto;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        background-color: #f9f9f9;
+    }
+    label {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    textarea {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    
+    input[type="radio"] {       
+        margin-right: 5px;
+    }
+       h1 {
+        color: #333;
+    }
+    form {
+        max-width: 600px;
+        margin: auto;
+    }
+    label {
+        display: block;
+        margin-bottom: 5px;
+    }
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    input[type="radio"] {
+        margin-right: 5px;
+    }
+    input[type="checkbox"] {
+        margin-right: 10px;
+    }
+    input[type="submit"] {
+        background-color: #4CAF50;
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    .query-container {
+  display: flex;
+  gap: 15px; /* Space between the two boxes */
+  margin-top: 10px;
+}
+
+.query-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  
+  /* This creates the separate box look */
+  border: 1px solid #ccc;
+  padding: 12px 20px;
+  border-radius: 8px;
+  flex: 1; /* Makes both boxes the same width */
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+/* Optional: Highlight the box when hovering */
+.query-card:hover {
+  border-color: #007bff;
+  background-color: #f9f9f9;
+}
+
+.section-title {
+  font-weight: bold;
+  font-family: sans-serif;
+}
+</style>
+</html>
